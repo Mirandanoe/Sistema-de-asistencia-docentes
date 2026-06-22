@@ -1,3 +1,4 @@
 env/
 venv/
-
+.squilte3
+db.sqlite3
